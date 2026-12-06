@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.16](https://github.com/MattKobayashi/fuelhook/compare/v3.0.15...v3.0.16) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update dependency apprise to v2.4.0 ([#498](https://github.com/MattKobayashi/fuelhook/issues/498)) ([38397bb](https://github.com/MattKobayashi/fuelhook/commit/38397bbdb229ca2dbcb3b2cac8adbe42e5e09043))
+
 ## [3.0.15](https://github.com/MattKobayashi/fuelhook/compare/v3.0.14...v3.0.15) (2026-11-21)
 
 
