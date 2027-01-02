@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.17](https://github.com/MattKobayashi/fuelhook/compare/v3.0.16...v3.0.17) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency apprise to v2.5.0 ([#517](https://github.com/MattKobayashi/fuelhook/issues/517)) ([270f1e6](https://github.com/MattKobayashi/fuelhook/commit/270f1e6ba585127486e6fa2a74ea9b6d72635a1c))
+* **deps:** update dependency apprise to v2.5.1 ([#519](https://github.com/MattKobayashi/fuelhook/issues/519)) ([7d4ed7c](https://github.com/MattKobayashi/fuelhook/commit/7d4ed7ceb66c7f28306b5e2bdf49c0939ecdbaf0))
+
 ## [3.0.16](https://github.com/MattKobayashi/fuelhook/compare/v3.0.15...v3.0.16) (2026-12-06)
 
 
